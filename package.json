@@ -1,0 +1,30 @@
+{
+  "name": "docusaurus-plugin-plandalf",
+  "version": "1.0.0",
+  "description": "Plandalf Buy buttons, Checkouts and Deadline timers",
+  "license": "MIT",
+  "repository": "github:plandalf/docusaurus-plugin-plandalf",
+  "keywords": [
+    "docusaurus",
+    "docusaurus-plugin",
+    "mdx"
+  ],
+  "files": [
+    "*.js",
+    "*.mjs",
+    "!eslint.config.mjs",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "@docusaurus/core": "^3.0.0",
+    "react": "^18 || ^19"
+  },
+  "scripts": {
+    "test": "node --test test.cjs",
+    "lint": "eslint *.js *.cjs *.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^10.0.0"
+  }
+}
