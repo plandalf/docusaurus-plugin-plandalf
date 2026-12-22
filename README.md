@@ -6,9 +6,9 @@ The browser loads Plandalf’s script at `https://<host>/js/plandalf-sdk.js` asy
 
 ## Install
 
-Use Docusaurus 3.0 or later. Download `docusaurus-plugin-plandalf-1.0.0.tgz` from [v1.0.0](https://github.com/plandalf/docusaurus-plugin-plandalf/releases/tag/v1.0.0). Remove any separate Plandalf script tag.
+Use Docusaurus 3.0 or later. Remove any separate Plandalf script tag.
 
-Run `npm install ./docusaurus-plugin-plandalf-1.0.0.tgz`. Add the plugin to docusaurus.config.js. Append the Markdown helper to the classic preset options for each section where you use the components. It keeps block elements out of paragraphs and supplies the source filename for errors.
+Run `npm install docusaurus-plugin-plandalf`. Add the plugin to docusaurus.config.js. Append the Markdown helper to the classic preset options for each section where you use the components. It keeps block elements out of paragraphs and supplies the source filename for errors.
 
 ```js
 const markdown = {
